@@ -1,0 +1,5 @@
+{
+  "name": "video-taste",
+  "owner": { "name": "kiefferganza" },
+  "plugins": [{ "name": "video-taste", "source": "./", "description": "Set up an editing taste once, then edit any clips to it." }]
+}

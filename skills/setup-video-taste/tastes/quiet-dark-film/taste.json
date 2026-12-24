@@ -1,0 +1,13 @@
+{
+  "name": "quiet-dark-film",
+  "canvas": { "width": 1080, "height": 1920, "fps": "30000/1001", "fit": "crop" },
+  "grade": { "strength": 1, "saturation": 0.82, "gamma": 1.5, "brightness": 0.94, "contrast": 0, "fade": 0, "tint": [1.03, 0.985, 0.93] },
+  "text": {
+    "caption": { "align": "right", "margin": 72, "y": 0.78125, "delay": 0.8 },
+    "title": { "align": "center", "y": 0.70833 },
+    "subtitle": { "align": "center", "y": 0.78125, "size": 42, "line_height": 56 }
+  },
+  "dissolve": 0,
+  "faces": { "blur": "main" },
+  "sound": { "clips": true, "crossfade": 0.12, "fade_in": 0.5, "fade_out": 1.4, "even_out": true, "lufs": -15, "peak_db": -2.5 }
+}
