@@ -55,6 +55,6 @@ What the numbers cannot say, for an editor who has never met the user. Exact val
 - **Sound.** What leads, what stays under.
 - **Faces.** What was promised.
 - **Never.** The user's own list.
-- **Corrections.** Empty at first. `edit-video` adds dated lines here.
+- **Corrections.** Empty at first. `update-taste` adds dated lines here.
 
 `tastes/quiet-dark-film/TASTE.md` is an example.

@@ -64,5 +64,5 @@ Fix, render, check again until a full pass finds nothing. The last line of `chec
 
 ## When the user corrects something
 
-Fix the edit. Then, if it would apply to the next video too, offer to save it to the taste. On a yes, change the value in `taste.json`, or the rule in `TASTE.md`, and add a dated line under
-**Corrections**. Show the change. A one-off stays in `edit.json`, under `override` if it is a taste value.
+Fix the edit. Then, if it would apply to the next video too, offer to save it to the taste. On a yes, use the `update-taste` skill.
+A one-off stays in `edit.json`, under `override` if it is a taste value.

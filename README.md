@@ -1,18 +1,19 @@
 # video-taste
 
-Two Claude skills for editing your own clips, of any kind, in a style you set once.
+Three Claude skills for editing your own clips, of any kind, in a style you set once.
 
-- **`/setup-video-taste`** works out your taste from a reference video, a finished edit you like, or a few questions. It shows sample frames for you to approve, then writes `TASTE.md` (the rules in plain words) and `taste.json` (the exact values). Run it once per project. It works in an empty folder, and you can rerun it to change the taste.
+- **`/setup-video-taste`** works out your taste from a reference video, a finished edit you like, or a few questions. It shows sample frames for you to approve, then writes `TASTE.md` (the rules in plain words) and `taste.json` (the exact values). Run it once per project. It works in an empty folder, and you can rerun it to start over.
 - **`edit-video`** edits clips to that taste. Say "edit the clips in `raw/12-24`". It picks moments, writes the shot list, renders, checks its own frames and reports. When you correct it, it offers to remember.
+- **`update-taste`** changes the taste when you say so: "from now on, no dissolves". It keeps both files in step, points out rules that clash, and shows before and after frames when the look changes.
 
 ## Install
 
 You need `ffmpeg` and [`uv`](https://docs.astral.sh/uv/). Python packages are fetched on first use.
 
-As personal skills, from this folder. Link both, since setup uses the script inside `edit-video`:
+As personal skills, from this folder. Link all three, since they use each other's files:
 
 ```bash
-ln -s "$PWD/skills/setup-video-taste" "$PWD/skills/edit-video" ~/.claude/skills/
+ln -s "$PWD/skills/setup-video-taste" "$PWD/skills/edit-video" "$PWD/skills/update-taste" ~/.claude/skills/
 ```
 
 Or as a Claude Code plugin, from this folder. Then type `/video-taste:setup-video-taste`:
@@ -26,6 +27,7 @@ claude plugin marketplace add "$PWD" && claude plugin install video-taste@video-
 1. Open Claude Code in a new or existing folder and type `/setup-video-taste`.
 2. Put clips in `raw/<name>/`.
 3. Say "edit the clips in `raw/<name>`".
+4. When your taste changes, say so, or type `/update-taste`.
 
 ```
 my-videos/
