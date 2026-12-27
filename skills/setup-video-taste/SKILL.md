@@ -1,6 +1,6 @@
 ---
 name: setup-video-taste
-description: Set up this folder for video editing. Works out your taste from a reference video, a finished edit or a few questions, shows you sample frames, and saves it for the edit-video skill. Run once per project, or again to change the taste.
+description: Set up this folder for video editing. Works out your taste from a reference video, a finished edit or a few questions, shows you sample frames, and saves it for the edit-video skill. Run once per project, or again to start over. For smaller changes, use update-taste.
 disable-model-invocation: true
 ---
 
@@ -24,8 +24,8 @@ Look for `taste.json`, `TASTE.md`, clips (in `raw/` or loose), finished videos i
 If clips exist, run `V inspect CLIPS --out edits/_setup/look` and open the sheets. Know what kind of footage it is, its shape,
 and whether people and speech are in it.
 
-**If a taste already exists, this is an update.** Show it in a few lines, ask what should change, and touch only that. Skip to
-the questions the change opens, then go on from step 4.
+**If a taste already exists**, show it in a few lines and ask whether to change parts of it or start over. To change parts, use the
+`update-taste` skill and stop here. To start over, go on, and copy both old files to `edits/_setup/previous/` before step 5 replaces them.
 
 ## 2. Find the starting point
 
@@ -70,9 +70,9 @@ Repeat until they approve. A yes to a description is not a yes to the look.
 
 ## 5. Write
 
-- `taste.json` and `TASTE.md` at the root. On an update, change the affected values and lines, keep the rest word for word, and show what changed.
+- `taste.json` and `TASTE.md` at the root.
 - `raw/` and `out/`, if missing.
 - If the folder is a git repository, offer to ignore `raw/`, `out/` and `edits/*/work/`.
 
-Finish by telling the user: put clips in `raw/<name>/`, then say "edit the clips in `raw/<name>`". Rerun this skill to change the
-taste, or edit either file by hand.
+Finish by telling the user: put clips in `raw/<name>/`, then say "edit the clips in `raw/<name>`". To change the taste
+later, they can just say so ("from now on, no dissolves"), or edit either file by hand.
